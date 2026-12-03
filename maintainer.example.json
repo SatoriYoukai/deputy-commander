@@ -1,0 +1,32 @@
+{
+  "skill_name": "deputy-commander",
+  "version": "0.1.0",
+  "governance_mode": "public_readonly_single_maintainer",
+  "sole_maintainer": {
+    "primary_workspace": "~/projects/your-main-battlefield-repo",
+    "role": "Chief Maintainer Session",
+    "write_scope": [
+      "SKILL.md",
+      "references/**",
+      "staging/L3_observations.md",
+      "archive/tombstones.md",
+      "maintainer.json"
+    ],
+    "l0_lock_policy": "HUMAN_COMMANDER_ONLY",
+    "l1_challenge_policy": "EVIDENCE_PR_ESCALATED_TO_HUMAN_COMMANDER",
+    "l2_l3_evolution_policy": "EMPIRICAL_FALSIFICATION_AND_ACTIVE_DUELS"
+  },
+  "public_session_permissions": {
+    "read_all": true,
+    "append_only_paths": [
+      "telemetry/flight_log.jsonl",
+      "prs/inbox/PR-*.md"
+    ],
+    "direct_rule_mutation_allowed": false
+  },
+  "cross_client_mounts": [
+    "~/.claude/skills/deputy-commander",
+    "~/.codex/skills/deputy-commander",
+    "~/.gemini/config/skills/deputy-commander"
+  ]
+}

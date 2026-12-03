@@ -1,0 +1,6 @@
+# Local private maintainer config (copy maintainer.example.json -> maintainer.json locally)
+maintainer.json
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
