@@ -2,7 +2,7 @@
 
 > **Why Keep Tombstones?**
 > 1. **Graduated Rules (`GRADUATED TO CODE`)**: Deterministic engineering lessons compiled into static linters/gateways so prose instructions can be deleted from `SKILL.md` without losing protection.
-> 2. **Falsified Dogmas (`FALSIFIED / SUNSET`)**: Intuitions and legacy 2023–2024 agent patterns disproven by controlled experiments or changed preconditions—recorded here so future sessions never resurrect them.
+> 2. **Falsified Dogmas (`FALSIFIED / SUNSET`)**: Intuitions and legacy 2023–2025 agent patterns disproven by controlled experiments or model-generation upgrades—recorded here so future sessions never resurrect them.
 
 ---
 
@@ -26,3 +26,4 @@
 | **`TOMB-F04`** | **Forcing multi-thousand-word rigid step-by-step workflows onto frontier reasoning models** | MSR *Freehand* (2026) proved heavy harnesses lose `5.1` pts and cost nearly `2×` more on frontier reasoning models (*Crutch-to-Cage*) | Model-conditional harnessing (`UC-04`): thin primitives for frontier reasoning, structured checklists for lightweight models |
 | **`TOMB-F05`** | **Blocking `clarification_needed` behind mandatory administrative tool-rating forms** | Trapped engineers facing upstream schema gaps into inventing fake scores or running knowingly flawed jobs | Toyota Jidoka rule: zero-penalty escalation with automatic lock-free workspace checkpointing |
 | **`TOMB-F06`** | **Freezing temporary emergency concurrency caps into permanent project law** | Inverse Chesterton's Fence: once multi-pool capacity and tiered storage landed, stripped-context caps idled resources | Mandatory `[Preconditions]` + `[Sunset Trigger]` on every non-`L0` rule |
+| **`TOMB-F07`** | **Academic-Citation Fossil Dogma: quoting 2023–2025.Q1 benchmark error rates without checking Evaluated Model Cohort** | Treating non-reasoning SFT `64.5%` blind spots (already cut `84.1%` by RL reasoning traces) or early synchronous pair-coding `+19%` slowdowns as permanent laws for 2026+ reasoning agents | `L1-3` Model-Cohort Depreciation Law: separate cross-generational invariants from old capability artifacts and test moving boundaries in `Active Duels` |
